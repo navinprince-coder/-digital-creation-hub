@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Creation Hub</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+font-family:Arial,sans-serif;
+background:#080b14;
+color:#fff;
+line-height:1.6;
+}
+nav{
+display:flex;justify-content:space-between;
+align-items:center;padding:22px 8%;
+background:#0d1220;
+position:sticky;top:0;z-index:10;
+border-bottom:1px solid #20283a;
+}
+.logo{font-size:21px;font-weight:bold;color:#7c9cff}
+nav a{color:#ddd;text-decoration:none;margin-left:20px}
+.hero{
+min-height:85vh;display:flex;
+flex-direction:column;justify-content:center;
+align-items:center;text-align:center;padding:30px;
+background:radial-gradient(ellipse at top,#24356a,#080b14 65%);
+}
+.hero h1{font-size:clamp(38px,7vw,72px);line-height:1.15}
+.hero h1 span{color:#829cff}
+.hero p{color:#b4bfd4;margin:22px 0;max-width:600px}
+.btn{
+display:inline-block;padding:13px 25px;
+background:#657ff5;color:white;
+border-radius:8px;text-decoration:none;
+font-weight:bold;margin:8px;
+}
+.btn:hover{background:#829aff}
+section{padding:85px 8%;text-align:center}
+section h2{font-size:34px;margin-bottom:15px}
+.sub{color:#aab4c8;margin-bottom:35px}
+.cards{
+display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;text-align:left;
+}
+.card{
+background:#111a2b;padding:27px;
+border:1px solid #27344d;border-radius:15px;
+transition:.25s;
+}
+.card:hover{transform:translateY(-7px);border-color:#829cff}
+.card h3{margin:12px 0;color:#91aaff}
+.card p{color:#b2bdd0}
+.icon{font-size:32px}
+.about{background:#0d1220}
+footer{
+padding:30px;text-align:center;
+background:#080b14;color:#8994aa;
+border-top:1px solid #20283a;
+}
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">DCH 🚀</div>
+<div>
+<a href="#home">Home</a>
+<a href="#projects">Projects</a>
+<a href="#about">About</a>
+</div>
+</nav>
+
+<header class="hero" id="home">
+<h1>Ideas Into <span>Reality.</span></h1>
+<p>
+Welcome to Digital Creation Hub — a creative space
+for websites, games, technology and digital experiences.
+</p>
+<a class="btn" href="#projects">Explore Projects</a>
+</header>
+
+<section id="projects">
+<h2>What We Create</h2>
+<p class="sub">Exploring creativity through technology.</p>
+
+<div class="cards">
+<div class="card">
+<div class="icon">🌐</div>
+<h3>Websites</h3>
+<p>Modern, responsive and creative websites
+built for the digital world.</p>
+</div>
+
+<div class="card">
+<div class="icon">🎮</div>
+<h3>Games</h3>
+<p>Interactive browser games and
+entertaining digital experiences.</p>
+</div>
+
+<div class="card">
+<div class="icon">✍️</div>
+<h3>Content</h3>
+<p>Creative digital content, ideas,
+stories and useful resources.</p>
+</div>
+
+<div class="card">
+<div class="icon">🤖</div>
+<h3>Technology</h3>
+<p>Experimenting with AI, coding
+and innovative digital tools.</p>
+</div>
+</div>
+</section>
+
+<section class="about" id="about">
+<h2>About Us</h2>
+<p class="sub">
+Digital Creation Hub is an independent creative
+initiative focused on building useful and engaging
+digital experiences.
+</p>
+<a class="btn"
+href="https://github.com/navinprince-coder/digital-creation-hub"
+target="_blank">Visit GitHub</a>
+</section>
+
+<footer>
+<p>© 2026 Digital Creation Hub</p>
+<p>Built with creativity and technology.</p>
+</footer>
+
+</body>
+</html>
